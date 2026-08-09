@@ -1,38 +1,31 @@
-.App {
-  text-align: center;
+* {
+  margin: 0px; padding: 0px; box-sizing: border-box;
 }
-
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.big_box{
+  display: flex; align-items: center; justify-content: space-around;
+  width: 100%; height: 100vh; background-color: lightslategray;
 }
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.game_box{
+  width: 600px; height: 600px; display: flex; flex-wrap: wrap;
 }
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+.game_item{
+  width: 25%; height: 150px; background-color: white; border : 3px solid lightslategray;
+  background-size: cover; background-position: center;
+  position: relative; transform-style: preserve-3d; transition: transform 0.3s ease-in-out; transform: rotateY(0deg);
 }
-
-.App-link {
-  color: #61dafb;
+.game_item::after{
+  content: "";
+  position: absolute; top: 0px; left: 0px; width: 100%; height: 100%;
+  backface-visibility: hidden; background-color: white;
 }
-
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.selected{
+  transform: rotateY(180deg);
 }
+.game_item_1{background-image: url('./images/1.jpg');}
+.game_item_2{background-image: url('./images/2.jpg');}
+.game_item_3{background-image: url('./images/3.png');}
+.game_item_4{background-image: url('./images/4.png');}
+.game_item_5{background-image: url('./images/5.png');}
+.game_item_6{background-image: url('./images/6.jpg');}
+.game_item_7{background-image: url('./images/7.png');}
+.game_item_8{background-image: url('./images/8.png');} 
